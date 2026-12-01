@@ -1,147 +1,69 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-    <!-- Meta tags for SEO -->
-    <title>Projects | K P Haren Raj</title>
-    <meta name="description" content="Explore software projects developed by K P Haren Raj, showcasing skills in programming, web development, and software engineering. Discover innovative solutions and creative applications built by a passionate developer and code artist.">
-    <link rel="icon" type="image/png" href="https://kpharenraj.github.io/HAREN_RAJ_PORTFOLIO/brandmark.png">
-    <meta name="author" content="K P Haren Raj">
-    <link rel="canonical" href="https://kpharenraj.github.io/HAREN_RAJ_PORTFOLIO/project.html">
-    <meta name="keywords" content="K P Haren Raj, Portfolio, Developer, Projects, Android Apps, Web Applications, Java Projects, Python Projects">
-
-    <!-- Default meta tags for character encoding and viewport settings -->
+    <!-- Document metadata and shared assets -->
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <!-- Link to external CSS stylesheet , indexing and google site verification -->
-    <link rel="stylesheet" href="style.css">
-    <meta name="google-site-verification" content="6rWuTjHbas4qFMOhIRWbhf5g7zzbc3XFrD84-v7HKLc" />
-    <meta name="robots" content="index, follow">
-
-    <!--OG tags and shared meta tags for social media-->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Browse selected projects by KP Haren Raj, from web experiences to programming experiments.">
+    <meta name="author" content="KP Haren Raj">
+    <link rel="canonical" href="https://kpharenraj.github.io/HAREN_RAJ_PORTFOLIO/projects.html">
+    <meta name="theme-color" content="#101117">
+    <meta name="color-scheme" content="dark light">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Projects | K P Haren Raj">
-    <meta property="og:description" content="Explore software projects developed by K P Haren Raj, showcasing skills in programming, web development, and software engineering. Discover innovative solutions and creative applications built by a passionate developer and code artist.">
-    <meta property="og:url" content="https://kpharenraj.github.io/HAREN_RAJ_PORTFOLIO/project.html">
+    <meta property="og:title" content="Projects | KP Haren Raj">
+    <meta property="og:description" content="Browse selected projects by KP Haren Raj, from web experiences to programming experiments.">
+    <meta property="og:url" content="https://kpharenraj.github.io/HAREN_RAJ_PORTFOLIO/projects.html">
     <meta property="og:image" content="https://kpharenraj.github.io/HAREN_RAJ_PORTFOLIO/brandmark.png">
-    <meta property="og:image:alt" content="K P Haren Raj's Portfolio Logo">
-    <meta property="og:site_name" content="K P Haren Raj | Portfolio">
-    <meta property="og:locale" content="en_IN">
-
-    <!--meta tags for twitter -->
+    <meta property="og:image:alt" content="KP Haren Raj portfolio mark">
+    <meta property="og:site_name" content="KP Haren Raj | Portfolio">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Projects | K P Haren Raj">
-    <meta name="twitter:description" content="Explore software projects developed by K P Haren Raj, showcasing skills in programming, web development, and software engineering. Discover innovative solutions and creative applications built by a passionate developer and code artist.">
+    <meta name="twitter:title" content="Projects | KP Haren Raj">
+    <meta name="twitter:description" content="Browse selected projects by KP Haren Raj, from web experiences to programming experiments.">
     <meta name="twitter:image" content="https://kpharenraj.github.io/HAREN_RAJ_PORTFOLIO/brandmark.png">
-    <meta name="twitter:image:alt" content="K P Haren Raj's Portfolio Logo">
-
-    <!--Theme Color and Color Scheme-->
-    <meta name="theme-color" content="#333333">
-    <meta name="color-scheme" content="light">
-
-    <!-- Apple Mobile tags-->
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="default">
-    <meta name="apple-mobile-web-app-title" content="K P Haren Raj | Portfolio">
-    <meta name="format-detection" content="telephone=no">
-
-    <!-- Microsoft tiles -->
-    <meta name="msapplication-TileColor" content="#333333">
-    <meta name="msapplication-TileImage" content="https://kpharenraj.github.io/HAREN_RAJ_PORTFOLIO/brandmark.png">
-
-    <!-- Referrer Policy -->
-    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="twitter:image:alt" content="KP Haren Raj portfolio mark">
+    <title>Projects | KP Haren Raj</title>
+    <link rel="icon" type="image/png" href="brandmark.png">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
-    <header>
-        <h1>I'm K P Haren Raj - A CODE ARTIST</h1>
-        <p>I am the one who loves to build the cool, crazy and mindblowing things</p>
-    </header>
-    <nav class="navigation-bar">
-        <div class="navdiv">
-            <div class="logo"><a href="index.html">Menu</a></div>
-            <ul class="menu-box">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="education.html">Education</a></li>
-                <li><a href="skills.html">Skills</a></li>
-                <li><a href="projects.html" class="active">Projects</a></li>
-                <li><a href="contact.html">Contact</a></li>
-                <button><a href="#">Login</a></button>
-                <button><a href="#">LogOut</a></button>
-            </ul>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <!-- Shared sticky navigation -->
+    <header class="site-header"><nav class="site-nav container" aria-label="Main navigation">
+        <a class="brand" href="index.html" aria-label="KP Haren Raj, home"><span class="brand-mark">H</span><span>Haren Raj<span class="brand-dot">.</span></span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Open navigation menu"><span></span><span></span><span></span></button>
+        <div class="nav-menu" id="primary-menu">
+            <a class="nav-link" href="index.html">Home</a><a class="nav-link" href="education.html">Education</a><a class="nav-link" href="skills.html">Skills</a>
+            <a class="nav-link active" href="projects.html" aria-current="page">Projects</a><a class="nav-link" href="contact.html">Contact</a>
+            <button class="theme-toggle" type="button" aria-label="Switch to light theme"><span class="theme-icon" aria-hidden="true">☼</span><span class="theme-label">Light mode</span></button>
         </div>
-    </nav>
-    <main>
-        <section id="esp">
-            <div class="section-content">
-                <h2>My Projects</h2>
-                <div class="grid grid-long">
-                    <a href="#"style="text-decoration: none; color: inherit;">
-                        <div class="card">
-                            <h3>LocoUni</h3>
-                            <p>A Web Application for new University Students to find different faculty members and locations in the university.</p>
-                            <a href="https://loco-uni.vercel.app/" target="_blank" rel="noopener noreferrer">Visit LocoUni website</a>
-                        </div>
-                    </a>
-                    <a href="#"style="text-decoration: none; color: inherit;">
-                        <div class="card">
-                            <h3>Portfolio Website</h3>
-                            <p>A responsive portfolio website built with HTML and CSS to showcase my work and skills.</p>
-                            <a href="https://kpharenraj.github.io/HAREN_RAJ_PORTFOLIO/" target="_blank" rel="noopener noreferrer">Visit Portfolio Website</a>
-                        </div>
-                    </a>
-                    <a href="#"style="text-decoration: none; color: inherit;">
-                        <div class="card">
-                            <h3>Secure Startup Vault</h3>
-                            <p>A secure application for storing and managing startup ideas and sensitive information.</p>
-                            <a href="https://secure-startup-vault-web.vercel.app/" target="_blank" rel="noopener noreferrer">Visit Secure Startup Vault website</a>
-                        </div>
-                    </a><a href="#"style="text-decoration: none; color: inherit;">
-                        <div class="card">
-                            <h3>Online Survey System - Gather</h3>
-                            <p>A responsive online survey system built with HTML, CSS, Java and JavaScript to collect and analyze user feedback.</p>
-                            <a href="https://online-survey-system-wxx7.onrender.com" target="_blank" rel="noopener noreferrer">Visit Online Survey System - Gather website</a>
-                        </div>
-                    </a>
-                    <a href="#"style="text-decoration: none; color: inherit;">
-                        <div class="card">
-                            <h3>Audiobook</h3>
-                            <p>A Python application that converts text from a file into a spoken audiobook.</p>
-                            <a href="https://github.com/kpharenraj/AudioBook.git" target="_blank" rel="noopener noreferrer">Visit Audiobook GitHub Repository</a>
-                        </div>
-                    </a>
-                    <a href="#"style="text-decoration: none; color: inherit;">
-                        <div class="card">
-                            <h3>Face Recognition App</h3>
-                            <p>A Python application that uses OpenCV to recognize faces in images and videos.</p>
-                            <a href="https://github.com/kpharenraj/Face_Recognition.git" target="_blank" rel="noopener noreferrer">Visit Face Recognition GitHub Repository</a>
-                        </div>
-                    </a>
-                    <a href="#"style="text-decoration: none; color: inherit;">
-                        <div class="card">
-                            <h3>Student Performance Prediction Model</h3>
-                            <p>A Python application that uses machine learning to predict student performance based on various factors.</p>
-                            <a href="https://github.com/kpharenraj/Student_Performance_Prediction.git" target="_blank" rel="noopener noreferrer">Visit Student Performance Prediction GitHub Repository</a>
-                        </div>
-                    </a>
-                </div>
+    </nav></header>
+    <main id="main-content">
+        <!-- Page introduction -->
+        <section class="page-intro container reveal"><p class="eyebrow">A FEW THINGS I’VE MADE</p><h1>Selected <span class="accent-text">projects.</span></h1><p>Experiments, useful tools, and ideas brought to life. More projects are always in progress.</p></section>
+        <!-- Project cards are rendered from the editable data array in script.js -->
+        <section class="section container" aria-label="Project gallery">
+            <div class="project-grid" id="project-grid"></div>
+            <noscript><p class="notice-card">Enable JavaScript to see the project gallery. You can also visit <a href="https://github.com/kpharenraj">my GitHub profile</a>.</p></noscript>
+        </section>
+        <!-- Public GitHub repositories load directly from the GitHub REST API -->
+        <section class="section container repository-section" aria-labelledby="repository-title">
+            <div class="section-heading reveal">
+                <p class="eyebrow">LIVE FROM GITHUB</p>
+                <h2 id="repository-title">Public <span class="accent-text">repositories.</span></h2>
+                <p class="repository-intro">A live list of my public GitHub repositories.</p>
             </div>
+            <p class="repository-status" id="repository-status" role="status" aria-live="polite">Repositories will load from GitHub when JavaScript is available.</p>
+            <div class="repository-grid" id="github-repositories" aria-busy="true"></div>
+            <div class="repository-fallback" id="repository-fallback" hidden>
+                <p>Browse my <a href="https://github.com/kpharenraj" target="_blank" rel="noopener noreferrer">GitHub profile</a> directly, or try loading the repositories again.</p>
+                <button class="repository-retry" id="repository-retry" type="button">Try again</button>
+            </div>
+            <noscript><p class="notice-card">Enable JavaScript to load repository cards, or visit <a href="https://github.com/kpharenraj">my GitHub profile</a>.</p></noscript>
         </section>
     </main>
-    <footer>
-        <div class="footer-content">
-            <address>
-                <p>Contact: <a href="mailto:koyalkarpulkalharenraj@gmail.com">koyalkarpulkalharenraj@gmail.com</a></p>
-                <div class="footer-social">
-                    <a href="https://github.com/kpharenraj" target="_blank" rel="noopener noreferrer">GitHub</a>
-                    <a href="https://www.linkedin.com/in/k-p-haren-raj" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                    <a href="https://x.com/KPHarenRaj" target="_blank" rel="noopener noreferrer">X</a>
-                    <a href="https://www.instagram.com/kpharenraj/" target="_blank" rel="noopener noreferrer">Instagram</a>
-                    <a href="https://www.facebook.com/profile.php?id=61591957987568" target="_blank" rel="noopener noreferrer">Facebook</a>
-                    <a href="https://www.youtube.com/@kpharenraj" target="_blank" rel="noopener noreferrer">YouTube</a>
-                </div>
-            </address>
-        </div>
-    </footer>
+    <!-- Shared footer -->
+    <footer class="site-footer"><div class="container footer-inner"><p>© <span data-current-year>2026</span> KP Haren Raj. Made with curiosity.</p><a href="mailto:koyalkarpulkalharenraj@gmail.com">Say hello <span aria-hidden="true">↗</span></a></div></footer>
+    <div class="cursor-dot" aria-hidden="true"></div>
 </body>
-</html> 
+</html>

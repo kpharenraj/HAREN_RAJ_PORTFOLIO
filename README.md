@@ -21,12 +21,12 @@ Hello! I’m Haren Raj, a passionate developer focused on building clean, functi
 This repository contains a personal portfolio website created to present my identity as a developer in a modern and accessible way. It serves as a digital resume and project gallery, making it easy for visitors to explore my background and interests at a glance.
 
 ## 2. Features
-- Responsive and visually polished layout
-- Dedicated sections for education, skills, projects, and contact
-- Smooth navigation across multiple pages
-- Structured content that highlights professional growth
-- Mobile-friendly design for a better viewing experience
-- Simple deployment through GitHub Pages
+- Responsive multi-page portfolio with shared navigation
+- Animated role text, scroll reveals, project card tilt, and education timeline
+- Persistent dark/light theme and accessible mobile navigation
+- Skills and project cards rendered with vanilla JavaScript
+- Formspree contact form with inline submission feedback
+- Static files only; deploy directly to GitHub Pages without a build step
 
 ## 3. Tech Stack
 - HTML5 for content structure
@@ -44,6 +44,7 @@ HAREN_RAJ_PORTFOLIO/
 ├── projects.html
 ├── skills.html
 ├── style.css
+├── script.js
 ├── education/
 │   ├── btech.html
 │   ├── diploma.html
@@ -78,6 +79,8 @@ HAREN_RAJ_PORTFOLIO/
 2. Open the project folder in your preferred editor.
 3. Launch the website locally using XAMPP or by opening the HTML files in a browser.
 4. For online deployment, publish the project through GitHub Pages.
+5. To activate the contact form, create a form at [Formspree](https://formspree.io/), then replace `YOUR_FORM_ID` in the `action` URL in `contact.html` with the form ID supplied by Formspree.
+6. To add or edit project cards, update the `projects` array in `script.js`. Leave a `demo` or `github` URL empty when that link is not available; the page will display it as coming soon.
 
 ## 6. Screenshots
 
@@ -110,10 +113,7 @@ HAREN_RAJ_PORTFOLIO/
 - Live Site: https://kpharenraj.github.io/HAREN_RAJ_PORTFOLIO/
 
 ## 8. Future Plans
-- Introduce dark mode
-- Add interactive animations and transitions
-- Expand the projects section with more detailed showcases
-- Improve accessibility and visual consistency
+- Expand project details with more screenshots and write-ups
 - Add a blog or testimonials section for a more dynamic portfolio
 
 ## 9. License
