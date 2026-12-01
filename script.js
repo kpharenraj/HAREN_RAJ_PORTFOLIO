@@ -188,7 +188,7 @@ if (terminalForm) {
             "I'm currently learning full-stack development."
         ]],
         ["skills", () => [
-            "Java · SQL · HTML · CSS · JavaScript · Git",
+            "Java · SQL · HTML · CSS · JavaScript · Git · Python · DSA · C · C++ · Operating Systems",
             "Currently learning: full-stack development."
         ]],
         ["projects", () => [
